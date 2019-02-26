@@ -77,6 +77,6 @@
 <br>
 **_** - несовпадение, **252** вместо **255**.
 
-Приведённые выше таблицы используются при перекодировки цветов в [spr2bmp](https://github.com/drilnet/vector-06c-spr2bmp) и [grf2bmp](https://github.com/drilnet/vector-06c-grf2bmp).
+Приведённые выше таблицы используются при перекодировке цветов в [spr2bmp](https://github.com/drilnet/vector-06c-spr2bmp) и [grf2bmp](https://github.com/drilnet/vector-06c-grf2bmp).
 
 Украина. (C) Демидов С.В.

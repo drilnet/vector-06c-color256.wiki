@@ -79,4 +79,4 @@
 
 Приведённые выше таблицы используются при перекодировке цветов в [spr2bmp](https://github.com/drilnet/vector-06c-spr2bmp) и [grf2bmp](https://github.com/drilnet/vector-06c-grf2bmp).
 
-Украина. (**C**) Демидов С.В.
+[Ukraine](https://en.wikipedia.org/wiki/Ukraine) (Украина). (**C**) Демидов С.В.

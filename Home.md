@@ -8,7 +8,7 @@
 <br>
 Всего **256** цветов.
 
-Таблицы перекодировки цвета:
+Таблицы:
 ```
     R - Red (красный). 255d / 7d = 36.428d.
     ---------------------------------
@@ -77,6 +77,6 @@
 <br>
 **_** - несовпадение, **252** вместо **255**.
 
-Приведённые выше таблицы используются при перекодировке цветов в [spr2bmp](https://github.com/drilnet/vector-06c-spr2bmp) и [grf2bmp](https://github.com/drilnet/vector-06c-grf2bmp).
+Приведённые выше таблицы используются при перекодировке цветов в [spr2bmp](https://github.com/drilnet/vector-06c-spr2bmp) и в [grf2bmp](https://github.com/drilnet/vector-06c-grf2bmp).
 
 [Ukraine](https://en.wikipedia.org/wiki/Ukraine) (Украина). (**C**) Демидов С.В.
